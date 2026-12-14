@@ -677,7 +677,7 @@ kubectl describe pod -l app=big-request
 ## 18. Repository Structure and Reproduction
 
 ```text
-CC_Experiment_4/
+cc_lab_exp04/
 ├── README.md                              ← this report
 ├── k8s/
 │   ├── deployment.yaml                    ← resource-demo: 6 replicas, requests 100m/64Mi, limits 200m/128Mi
