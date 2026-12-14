@@ -1,0 +1,85 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# IDE / Editor Settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Research & Copyrighted Artifacts
+# Prohibit uploading large copyrighted publisher PDFs to public GitHub
+*.pdf
+literature_survey/papers/*.pdf
+
+# Large Datasets and Trace Archives (> 10MB)
+*.tar.gz
+*.zip
+*.7z
+*.rar
+*.parquet
+*.h5
+*.bin
+datasets/*.csv.gz
+
+# Local temporary backups
+_backup*/
+scratch/
+
+# Solution: raw downloads (EIA-930 ~90 MB, job log); rebuild with solution/src scripts
+solution/data/raw/
+
+# Instructor's paper (P31): full text not public (unpublished; contains author e-mails). The note in
+# literature_survey/notes/ is public; ask the team for the PDF.
+literature_survey/markdown_papers/P31.md
+# Trained RL models are kept (2.2 MB) as an exception to *.zip
+!solution/results/rl/models/*.zip
+# 4,096-step smoke-test run (not a result)
+solution/results/rl/*_s99*
+.pytest_cache/
+solution/results/rl/models/*_s99*
+# Dashboard layout-check output and its Node packages (not results)
+dashboard/tests/screens/
+node_modules/
